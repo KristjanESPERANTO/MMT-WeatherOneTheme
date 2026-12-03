@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.2](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/compare/v0.1.1...v0.1.2) (2026-12-03)
+
+### Added
+
+* **config:** add config schema ([253dbb1](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/commit/253dbb110c59d1a1d6bdde06ec9b66caeedc6c73))
+* **weather:** hide zero forecast values ([32f3434](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/commit/32f34348bca9cd53f83a3daafbb490376248ebe5))
+
+### Chores
+
+* convert changelog config to mjs ([1a6cf2c](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/commit/1a6cf2cae9ef9bff3484c5fa40909fb968708dd1))
+* update devDependencies ([d2a9d95](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/commit/d2a9d955bc8703b1bb35a1bca0e9f90f41056e50))
+
+### Code Refactoring
+
+* **weather:** remove icon mapper ([37a6a3f](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/commit/37a6a3fdd035003be51546115ee6e4eb706ba3e6))
+
 ## [0.1.1](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme/compare/v0.1.0...v0.1.1) (2026-09-12)
 
 ### Fixed
