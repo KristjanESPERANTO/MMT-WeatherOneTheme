@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["themeDir"],
+  "properties": {
+    "themeDir": {
+      "type": "string",
+      "default": "../../../modules/MMT-WeatherOneTheme",
+      "description": "Path to the MMT-WeatherOneTheme directory"
+    },
+    "iconset": {
+      "type": "string",
+      "enum": ["mm", "1s", "5a", "2s", "3s", "2a", "4af", "4al"],
+      "default": "2s",
+      "description": "Weather icon set"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["current", "forecast", "hourly"],
+      "description": "Weather view to render"
+    },
+    "weatherProvider": {
+      "type": "string",
+      "description": "Weather provider supported by the core weather module"
+    },
+    "lat": {
+      "type": ["number", "string"],
+      "description": "Latitude for the weather location"
+    },
+    "lon": {
+      "type": ["number", "string"],
+      "description": "Longitude for the weather location"
+    },
+    "showFeelsLike": {
+      "type": "boolean",
+      "default": true
+    },
+    "showPrecipitationAmount": {
+      "type": "boolean",
+      "default": true
+    },
+    "showPrecipitationProbability": {
+      "type": "boolean",
+      "default": true
+    },
+    "showUVIndex": {
+      "type": "boolean",
+      "default": true
+    },
+    "showHumidity": {
+      "oneOf": [
+        { "type": "boolean" },
+        { "type": "string", "enum": ["temp", "wind"] }
+      ],
+      "description": "Humidity display option"
+    },
+    "colored": {
+      "type": "boolean",
+      "default": true
+    },
+    "fade": {
+      "type": "boolean",
+      "default": true
+    },
+    "maxNumberOfDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "forecastDateFormat": {
+      "type": "string"
+    },
+    "maxEntries": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}
