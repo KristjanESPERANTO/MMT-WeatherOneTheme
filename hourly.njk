@@ -102,7 +102,7 @@
             {% endif %}
             {% if config.showPrecipitationProbability %}
               <td class="mmtw-col-metric">
-                {% if hour.precipitationProbability is defined and hour.precipitationProbability is not none %}
+                {% if hour.precipitationProbability is defined and hour.precipitationProbability is not none and (config.hideZeroes === false or hour.precipitationProbability > 0) %}
                   <span class="wi wi-raindrop"></span>
                   {{ hour.precipitationProbability | unit('precip', '%') }}
                 {% else %}
@@ -112,7 +112,7 @@
             {% endif %}
             {% if config.showPrecipitationAmount %}
               <td class="mmtw-col-metric">
-                {% if hour.precipitationAmount is defined and hour.precipitationAmount is not none and (not config.hideZeroes or hour.precipitationAmount > 0) %}
+                {% if hour.precipitationAmount is defined and hour.precipitationAmount is not none and (config.hideZeroes === false or hour.precipitationAmount > 0) %}
                   <span class="wi wi-umbrella"></span>
                   {{ hour.precipitationAmount | unit("precip", hour.precipitationUnits) }}
                 {% else %}
@@ -122,7 +122,7 @@
             {% endif %}
             {% if config.showUVIndex %}
               <td class="mmtw-col-metric">
-                {% if hour.uvIndex is defined and hour.uvIndex is not none and hour.uvIndex != 0 %}
+                {% if hour.uvIndex is defined and hour.uvIndex is not none and (config.hideZeroes === false or hour.uvIndex != 0) %}
                   <span class="wi wi-hot"></span>
                   {{ hour.uvIndex }}
                 {% else %}

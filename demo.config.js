@@ -92,6 +92,7 @@ const config = {
         showPrecipitationAmount: true,
         showPrecipitationProbability: true,
         showUVIndex: true,
+        hideZeroes: true,
         colored: true,
         fade: false
       }
@@ -112,6 +113,7 @@ const config = {
         showPrecipitationAmount: true,
         showPrecipitationProbability: true,
         showUVIndex: true,
+        hideZeroes: true,
         colored: true,
         fade: false
       }

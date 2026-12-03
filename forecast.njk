@@ -104,7 +104,7 @@
             <td class="mmtw-col-temp mmtw-max">{{ f.maxTemperature | roundValue | unit("temperature") | decimalSymbol }}</td>
             {% if config.showPrecipitationProbability %}
               <td class="mmtw-col-metric">
-                {% if f.precipitationProbability is defined and f.precipitationProbability is not none %}
+                {% if f.precipitationProbability is defined and f.precipitationProbability is not none and (config.hideZeroes === false or f.precipitationProbability > 0) %}
                   <span class="wi wi-raindrop"></span>
                   {{ f.precipitationProbability | unit('precip', '%') }}
                 {% else %}
@@ -114,7 +114,7 @@
             {% endif %}
             {% if config.showPrecipitationAmount %}
               <td class="mmtw-col-metric">
-                {% if f.precipitationAmount is defined and f.precipitationAmount is not none %}
+                {% if f.precipitationAmount is defined and f.precipitationAmount is not none and (config.hideZeroes === false or f.precipitationAmount > 0) %}
                   <span class="wi wi-umbrella"></span>
                   {{ f.precipitationAmount | unit("precip", f.precipitationUnits) }}
                 {% else %}
@@ -124,7 +124,7 @@
             {% endif %}
             {% if config.showUVIndex %}
               <td class="mmtw-col-metric">
-                {% if f.uvIndex is defined and f.uvIndex is not none %}
+                {% if f.uvIndex is defined and f.uvIndex is not none and (config.hideZeroes === false or f.uvIndex != 0) %}
                   <span class="wi wi-hot"></span>
                   {{ f.uvIndex }}
                 {% else %}
