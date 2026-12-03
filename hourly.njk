@@ -83,9 +83,9 @@
                 {% set mappedIconType = iconTypeMap[hour.weatherType] or hour.weatherType %}
                 {% set customIconType = mappedIconType if mappedIconType in ["01d", "01n", "02d", "02n", "03d", "03n", "04d", "04n", "09d", "09n", "10d", "10n", "11d", "11n", "13d", "13n", "50d", "50n"] else "03d" %}
                 {% if hasCustomIconSet %}
-                  <img class="mmtw-icon-img{% if iconSet == \"2a\" %} mmtw-icon-img-2a-compact{% endif %}" src="modules/MMT-WeatherOneTheme/icons/{{ iconSet }}/{{ customIconType }}.{{ iconFormat }}" alt="{{ customIconType }}">
+                  <img class="mmtw-icon-img{% if iconSet == "2a" %} mmtw-icon-img-2a-compact{% endif %}" src="modules/MMT-WeatherOneTheme/icons/{{ iconSet }}/{{ customIconType }}.{{ iconFormat }}" alt="{{ customIconType }}">
                 {% else %}
-                  <span class="wi weathericon wi-{{ hour.weatherType }} mmtw-hour-icon"></span>
+                  <span class="wi weathericon wi-{{ hour.weatherType }} mmtw-icon"></span>
                 {% endif %}
               </span>
             </td>
